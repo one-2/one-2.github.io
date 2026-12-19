@@ -1,0 +1,10 @@
+# Paths that the internal link check does not fail on.
+#
+# A line that ends in "/*" is a site that another repository publishes under
+# www.stelliott.online. The build of this repository cannot see its pages.
+# Add a line when you link to a new one.
+/glassbay/*
+/multiagent-news/*
+#
+# Any other line is one path that is already broken on master.
+# There are none on master at 5574290.
